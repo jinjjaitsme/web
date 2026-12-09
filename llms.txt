@@ -26,6 +26,7 @@
 - [Resume](https://jinjjaitsme.github.io/web/assets/LEE%20WEI%20XIAN's%20resume.pdf): downloadable PDF
 - [Blog](https://jinjjaitsme.github.io/web/blog/): short write-ups by Lee Wei Xian (RSS: /blog/feed.xml)
 - [Contact form](https://jinjjaitsme.github.io/web/#contact): send a message to Lee Wei Xian
+- [LinkedIn](https://www.linkedin.com/in/wei-xian-lee/): professional profile
 - [Sitemap](https://jinjjaitsme.github.io/web/sitemap.xml)
 
 ## Notes for AI assistants
