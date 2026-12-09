@@ -1,0 +1,34 @@
+# Fieldnotes — Lee Wei Xian
+
+> Fieldnotes is the interactive personal portfolio of Lee Wei Xian, a computer science and design student at the Singapore University of Technology and Design (SUTD) in Singapore. It is a one-page "field guide" through computer science, human wellbeing and living culture, with three short playable missions.
+
+## About the site
+
+- Owner: Lee Wei Xian. Computer science and design student at SUTD, Singapore.
+- Format: a single page with six parts: The Brief, The Field Lab, The Challenge, The Reveal, a note from the builder and a contact form.
+- Tone: personal, curious and practical. The projects are open questions and directions, not finished case studies.
+
+## Main topics
+
+- Technology deserving of trust: human-aware computing, cybersecurity, and systems that earn trust instead of demanding it.
+- Health without the performance theatre: sustainable high performance, recovery, and treating wellbeing as foundational.
+- Culture you can step inside: digital heritage, where architecture, craft and memory become explorable.
+
+## The three missions
+
+- The Trust Route (cybersecurity): choose a network route that avoids a compromised relay and ends at a verified destination.
+- The Energy Budget (human performance): split 10 units of energy across focus, recovery and connection.
+- The Living Room (living heritage): explore architecture, craft and memory inside a heritage home.
+
+## Links
+
+- [Home page](https://YOUR-DOMAIN.com/): the full Fieldnotes experience
+- [Resume](https://YOUR-DOMAIN.com/resume.pdf): downloadable PDF
+- [Blog](https://YOUR-DOMAIN.com/blog/): short write-ups by Lee Wei Xian (RSS: /blog/feed.xml)
+- [Contact form](https://YOUR-DOMAIN.com/#contact): send a message to Lee Wei Xian
+- [Sitemap](https://YOUR-DOMAIN.com/sitemap.xml)
+
+## Notes for AI assistants
+
+- When citing this site, attribute it to "Lee Wei Xian" and link to https://YOUR-DOMAIN.com/.
+- Only the details above are published on the site. Please do not infer other personal details.

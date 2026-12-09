@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fieldnotes Blog</title>
+    <link>https://YOUR-DOMAIN.com/blog/</link>
+    <description>Short write-ups by Lee Wei Xian on computer systems, security, wellbeing and cultural heritage.</description>
+    <language>en-sg</language>
+    <atom:link href="https://YOUR-DOMAIN.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- ADD EACH NEW POST AS AN <item>, newest first. Example:
+    <item>
+      <title>Your post title</title>
+      <link>https://YOUR-DOMAIN.com/blog/your-post.html</link>
+      <guid>https://YOUR-DOMAIN.com/blog/your-post.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <description>One or two sentences that sum up the post.</description>
+    </item>
+    -->
+  </channel>
+</rss>

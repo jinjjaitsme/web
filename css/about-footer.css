@@ -1,0 +1,201 @@
+/* Manifesto band, about section, footer, toast and the thread modal */
+.manifesto {
+  background: linear-gradient(110deg, #c6ec82, #def0b4);
+  color: #172117;
+  padding: 90px 10%;
+  text-align: center;
+}
+.manifesto .section-kicker {
+  font: 9px var(--mono);
+  letter-spacing: 0.18em;
+  color: #526345;
+}
+.manifesto h2 {
+  font-size: clamp(34px, 5vw, 65px);
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+  margin: 25px auto;
+  max-width: 950px;
+}
+.manifesto h2 em {
+  font-family: var(--serif);
+  font-weight: 400;
+  color: #536c38;
+}
+.manifesto p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #4f603f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 10%;
+  align-items: start;
+}
+.about-identity {
+  border-left: 1px solid var(--lime);
+  padding: 4px 0 4px 24px;
+}
+.about-identity h2 {
+  font-size: clamp(39px, 5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.07em;
+  margin: 20px 0;
+}
+.about-identity h2 em {
+  font-family: var(--serif);
+  font-weight: 400;
+  color: var(--lime);
+}
+.about-identity p,
+.about-copy p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #a8b7aa;
+}
+.about-copy .lead {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #e7ecdf;
+  margin-top: 0;
+}
+.principles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 40px;
+}
+.principle {
+  border-top: 1px solid var(--line);
+  padding: 17px 10px 0 0;
+}
+.principle span {
+  font: 9px var(--mono);
+  color: var(--lime);
+}
+.principle b {
+  display: block;
+  font-size: 12px;
+  margin: 10px 0 4px;
+}
+.principle small {
+  color: #8d9d91;
+  font-size: 10px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 6%;
+  border-top: 1px solid #ffffff21;
+  background: #070c0b;
+  color: #8b9a8e;
+}
+.footer .brand {
+  min-width: 0;
+}
+.footer-note {
+  font: 8px var(--mono);
+  letter-spacing: 0.12em;
+}
+.footer a:last-child {
+  font: 8px var(--mono);
+  letter-spacing: 0.1em;
+  color: var(--lime);
+}
+.toast {
+  position: fixed;
+  z-index: 60;
+  bottom: 22px;
+  left: 50%;
+  transform: translate(-50%, 15px);
+  opacity: 0;
+  pointer-events: none;
+  background: var(--lime);
+  color: #152015;
+  padding: 12px 17px;
+  font: 9px var(--mono);
+  letter-spacing: 0.1em;
+  box-shadow: 0 8px 30px #0008;
+  transition: all 0.25s;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: #020706c9;
+  display: none;
+  place-items: center;
+  padding: 20px;
+  backdrop-filter: blur(7px);
+}
+.modal-backdrop.open {
+  display: grid;
+}
+.modal {
+  width: min(600px, 100%);
+  position: relative;
+  background: linear-gradient(145deg, #1a2a20, #0a120e);
+  border: 1px solid #c7f36a75;
+  padding: 28px;
+  box-shadow: 0 30px 90px #000b;
+}
+.modal-close {
+  position: absolute;
+  right: 16px;
+  top: 13px;
+  background: none;
+  border: 0;
+  color: #c8d4c8;
+  font-size: 21px;
+  cursor: pointer;
+}
+.modal .kicker {
+  font: 8px var(--mono);
+  letter-spacing: 0.15em;
+  color: var(--lime);
+}
+.modal h3 {
+  font-size: 29px;
+  letter-spacing: -0.05em;
+  margin: 15px 0;
+}
+.modal p {
+  font-size: 11px;
+  color: #aab8ad;
+  line-height: 1.8;
+}
+.modal-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+}
+.modal-list button {
+  border: 1px solid #ffffff24;
+  background: #0d1911;
+  text-align: left;
+  padding: 13px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.modal-list button:hover {
+  border-color: var(--lime);
+}
+
+/* Name and school line in the About section (also feeds search engines) */
+.about-identity .byline {
+  color: var(--ink);
+  font-weight: 600;
+}
+.about-identity .byline span {
+  color: var(--lime);
+  font-weight: 500;
+}

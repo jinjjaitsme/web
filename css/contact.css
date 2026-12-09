@@ -1,0 +1,158 @@
+/* Contact section: intro on the left, message form on the right */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 8%;
+  align-items: start;
+  margin-top: 54px;
+}
+.contact-intro h2 {
+  font-size: clamp(39px, 5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.07em;
+  margin: 20px 0;
+}
+.contact-intro h2 em {
+  font-family: var(--serif);
+  font-weight: 400;
+  color: var(--lime);
+}
+.contact-intro p {
+  max-width: 380px;
+  font-size: 12px;
+  line-height: 1.9;
+  color: #a8b7aa;
+}
+.contact-direct {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+  justify-items: start;
+}
+.contact-direct a {
+  font: 11px var(--mono);
+  letter-spacing: 0.08em;
+  color: var(--lime);
+  border-bottom: 1px solid #c7f36a55;
+  padding-bottom: 3px;
+  transition: border-color 0.2s;
+}
+.contact-direct a:hover {
+  border-color: var(--lime);
+}
+
+/* The form panel (same glass look as the route picker) */
+.contact-form {
+  display: grid;
+  gap: 18px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, #18251f, #0d1512);
+  box-shadow: 0 22px 60px #0003;
+  color-scheme: dark; /* dark dropdown and scrollbar */
+}
+.field {
+  display: grid;
+  gap: 8px;
+}
+.field label {
+  font: 9px var(--mono);
+  letter-spacing: 0.14em;
+  color: #a5b3a7;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #ffffff2e;
+  border-radius: 0;
+  background: #0b1510;
+  color: var(--ink);
+  font: 13px var(--sans);
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.field textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.6;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #6f7f75;
+}
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+  border-color: #c7f36a66;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--lime);
+  background: #101d16;
+  outline: none;
+  box-shadow: 0 0 0 3px #c7f36a26; /* focus glow replaces the default outline */
+}
+.field [aria-invalid="true"] {
+  border-color: #ff8888;
+}
+
+/* Spam trap: off-screen, not display:none, so bots still fill it in */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.contact-form button[type="submit"] {
+  cursor: pointer;
+}
+.contact-form button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
+}
+.form-status {
+  min-height: 1.7em;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.7;
+  color: #c9d7c8;
+}
+.form-status.error {
+  color: #ffc5c5;
+}
+.form-status.success {
+  color: var(--lime);
+}
+.form-status a {
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    margin-top: 36px;
+  }
+  .field label {
+    font-size: 10px;
+  }
+  /* 16px stops iPhones zooming the page when a field is tapped */
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 16px;
+  }
+}

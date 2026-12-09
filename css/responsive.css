@@ -1,0 +1,345 @@
+/* Breakpoints (1100px, 760px, 420px) and the reduced motion preference */
+@media (max-width: 1100px) {
+  .topbar {
+    padding: 0 3.5%;
+  }
+  .nav {
+    gap: 13px;
+  }
+  .nav a {
+    font-size: 8px;
+  }
+  .hero-inner {
+    padding-left: 4%;
+    padding-right: 4%;
+    grid-template-columns: minmax(340px, 0.95fr) minmax(230px, 0.65fr);
+    gap: 3%;
+  }
+  .hero h1 {
+    font-size: clamp(52px, 6vw, 76px);
+  }
+  .hero-bottom {
+    left: 3%;
+    right: 3%;
+  }
+  .status-chip {
+    font-size: 7px;
+    padding: 0 9px;
+  }
+  .quest-card {
+    padding: 10px;
+    min-height: 79px;
+  }
+  .quest-card strong {
+    font-size: 9px;
+  }
+}
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 70px;
+  }
+  .topbar {
+    height: 66px;
+    padding: 0 5%;
+  }
+  .brand {
+    min-width: 0;
+  }
+  .brand-symbol {
+    width: 37px;
+    height: 37px;
+  }
+  .brand-name {
+    font-size: 12px;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    padding: 20px 6%;
+    background: #07100ff2;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .nav.open {
+    display: flex;
+  }
+  .nav a {
+    font-size: 10px;
+    padding: 13px 0;
+    border-bottom: 1px solid #ffffff16;
+  }
+  .nav .resume-btn {
+    margin-top: 12px;
+    text-align: center;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .hero {
+    height: auto;
+    min-height: 960px;
+    max-height: none;
+  }
+  .hero-bg {
+    object-position: 58% center;
+  }
+  .hero-shade {
+    background: linear-gradient(
+        90deg,
+        #050b0bea 0%,
+        #050b0bbf 58%,
+        #050b0b40 100%
+      ),
+      linear-gradient(0deg, #050b0bf2 0%, #050b0b20 70%);
+  }
+  .hero-inner {
+    height: auto;
+    min-height: 900px;
+    display: flex;
+    flex-direction: column;
+    padding: 125px 6% 250px;
+    gap: 32px;
+  }
+  .hero-copy {
+    max-width: 600px;
+  }
+  .hero h1 {
+    font-size: clamp(55px, 11vw, 78px);
+    max-width: 530px;
+    margin: 25px 0 18px;
+  }
+  .hero-lede {
+    max-width: 390px;
+    font-size: 13px;
+  }
+  .hero-world {
+    align-self: flex-end;
+    width: min(330px, 88%);
+    margin-top: 0;
+  }
+  .hero-bottom {
+    left: 5%;
+    right: 5%;
+    bottom: 27px;
+    display: block;
+  }
+  .status-chip {
+    display: inline-flex;
+    margin-bottom: 10px;
+  }
+  .quest-strip {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .quest-card {
+    min-height: 68px;
+  }
+  .quest-card b {
+    font-size: 15px;
+    margin-bottom: 2px;
+  }
+  .quest-card strong {
+    font-size: 9px;
+  }
+  .quest-card small {
+    font-size: 8px;
+  }
+  .journey-line,
+  .hero-foot {
+    display: none;
+  }
+  .section {
+    padding: 82px 6%;
+  }
+  .brief-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .brief-title {
+    position: static;
+  }
+  .section-heading {
+    display: block;
+    margin: 32px 0;
+  }
+  .section-heading p {
+    margin-top: 18px;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-card {
+    min-height: 285px;
+  }
+  .project-graphic {
+    height: 90px;
+  }
+  .project-graphic svg {
+    width: 95px;
+    height: 95px;
+  }
+  .game-head {
+    display: block;
+  }
+  .scoreboard {
+    display: inline-block;
+    margin-top: 20px;
+    min-width: 150px;
+  }
+  .mission-layout {
+    grid-template-columns: 1fr;
+  }
+  .mission-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .mission-tab {
+    padding: 11px 9px;
+  }
+  .mission-tab .n {
+    font-size: 7px;
+  }
+  .mission-tab strong {
+    font-size: 9px;
+  }
+  .mission-tab small {
+    font-size: 8px;
+  }
+  .mission-panel {
+    min-height: 0;
+    padding: 17px;
+  }
+  .route-map {
+    height: 160px;
+  }
+  .route-choices {
+    grid-template-columns: 1fr;
+  }
+  .route-choice {
+    padding: 11px;
+  }
+  .house-explore {
+    grid-template-columns: 1fr;
+  }
+  .house-illustration {
+    min-height: 210px;
+  }
+  .principles {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .manifesto {
+    padding: 72px 7%;
+  }
+  .footer {
+    flex-wrap: wrap;
+  }
+  .footer-note {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 420px) {
+  .brand-tag {
+    font-size: 7px;
+  }
+  .hero {
+    min-height: 1050px;
+  }
+  .hero-inner {
+    min-height: 990px;
+    padding-top: 112px;
+    padding-bottom: 250px;
+  }
+  .hero h1 {
+    font-size: 54px;
+  }
+  .hero-actions {
+    gap: 9px;
+  }
+  .primary-cta,
+  .secondary-cta {
+    padding: 13px 12px;
+    font-size: 8px;
+  }
+  .hero-world {
+    width: 100%;
+  }
+  .world-link {
+    padding: 10px 4px;
+  }
+  .section-heading h2 {
+    font-size: 41px;
+  }
+  .route-panel {
+    padding: 16px;
+  }
+  .alloc-row {
+    grid-template-columns: 88px 1fr 28px;
+    gap: 8px;
+  }
+  .alloc-row label {
+    font-size: 8px;
+  }
+  .dossier-lock {
+    display: block;
+  }
+  .dossier-lock button {
+    margin-top: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Phones: lift the smallest monospace labels (7–9px) to a readable 10px */
+@media (max-width: 760px) {
+  .eyebrow,
+  .micro,
+  .section-kicker,
+  .quest-id,
+  .panel-kicker,
+  .hud-label,
+  .mission-tag,
+  .game-status,
+  .tiny-label,
+  .brand-tag,
+  .nav a,
+  .status-chip,
+  .hero-foot,
+  .footer-note,
+  .section-top b,
+  .section-top span:last-child,
+  .route-panel-top,
+  .route-note,
+  .mission-topline,
+  .scoreboard small,
+  .alloc-row label,
+  .alloc-total,
+  .dossier-facts span,
+  .dossier-lock button,
+  .modal .kicker,
+  .principle span,
+  .quest-card small,
+  .mission-tab small,
+  .artifact small,
+  .route-choice small,
+  .toast,
+  .footer a:last-child {
+    font-size: 10px;
+  }
+}

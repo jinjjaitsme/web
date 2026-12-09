@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jinjjaitsme.github.io/web/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jinjjaitsme.github.io/web/assets/og-image.jpg</image:loc>
+      <image:title>Fieldnotes — a Singapore skyline at night with a lone explorer facing a heritage shophouse</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jinjjaitsme.github.io/web/blog/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Add each published post here:
+  <url>
+    <loc>https://jinjjaitsme.github.io/web/blog/your-post.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  -->
+</urlset>
