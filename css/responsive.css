@@ -78,7 +78,7 @@
     text-align: center;
   }
   .menu-toggle {
-    display: block;
+    display: flex;
   }
   .hero {
     height: auto;

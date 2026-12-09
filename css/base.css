@@ -106,10 +106,31 @@ button {
   color: var(--lime);
   opacity: 1;
 }
-.nav a span {
-  color: var(--lime);
-  font-size: 12px;
+.nav-icon {
+  width: 14px;
+  height: 14px;
   margin-right: 6px;
+  vertical-align: -3px;
+  color: var(--lime);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.inline-icon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.play-icon {
+  fill: currentColor;
+  stroke: none;
 }
 .resume-btn {
   border: 1px solid #c7f36a9c !important;
@@ -121,12 +142,32 @@ button {
 }
 .menu-toggle {
   display: none;
+  align-items: center;
+  justify-content: center;
   background: transparent;
   border: 1px solid var(--line);
   border-radius: 8px;
   width: 40px;
   height: 38px;
-  font-size: 20px;
+  color: var(--lime);
+  cursor: pointer;
+}
+.menu-icon {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+.menu-icon-close {
+  display: none;
+}
+.menu-toggle[aria-expanded="true"] .menu-icon-open {
+  display: none;
+}
+.menu-toggle[aria-expanded="true"] .menu-icon-close {
+  display: block;
 }
 
 /* Keyboard focus ring: only shows when tabbing, not on mouse clicks */

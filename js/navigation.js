@@ -9,13 +9,16 @@
   menuToggle.addEventListener("click", () => {
     const open = menu.classList.toggle("open");
     menuToggle.setAttribute("aria-expanded", String(open));
-    menuToggle.textContent = open ? "×" : "☰";
+    menuToggle.setAttribute(
+      "aria-label",
+      open ? "Close navigation" : "Open navigation",
+    );
   });
   $$("#mainNav a").forEach((a) =>
     a.addEventListener("click", () => {
       menu.classList.remove("open");
       menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.textContent = "☰";
+      menuToggle.setAttribute("aria-label", "Open navigation");
     }),
   );
   $$("[data-scroll]").forEach((b) =>

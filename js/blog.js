@@ -13,7 +13,10 @@
     const setMenu = (open) => {
       menu.classList.toggle("open", open);
       menuButton.setAttribute("aria-expanded", String(open));
-      menuButton.textContent = open ? "×" : "☰";
+      menuButton.setAttribute(
+        "aria-label",
+        open ? "Close navigation" : "Open navigation",
+      );
     };
     menuButton.addEventListener("click", () =>
       setMenu(!menu.classList.contains("open")),
