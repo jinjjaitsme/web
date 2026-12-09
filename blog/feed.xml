@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Fieldnotes Blog</title>
-    <link>https://YOUR-DOMAIN.com/blog/</link>
-    <description>Short write-ups by Lee Wei Xian on computer systems, security, wellbeing and cultural heritage.</description>
+    <link>https://jinjjaitsme.github.io/web/blog/</link>
+    <description>Notes on cybersecurity, human wellbeing and digital cultural heritage by Lee Wei Xian, an SUTD student in Singapore.</description>
     <language>en-sg</language>
-    <atom:link href="https://YOUR-DOMAIN.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://jinjjaitsme.github.io/web/blog/feed.xml" rel="self" type="application/rss+xml"/>
 
     <!-- ADD EACH NEW POST AS AN <item>, newest first. Example:
     <item>
