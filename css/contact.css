@@ -30,12 +30,20 @@
   justify-items: start;
 }
 .contact-direct a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font: 11px var(--mono);
   letter-spacing: 0.08em;
   color: var(--lime);
   border-bottom: 1px solid #c7f36a55;
   padding-bottom: 3px;
   transition: border-color 0.2s;
+}
+.contact-direct svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
 }
 .contact-direct a:hover {
   border-color: var(--lime);
